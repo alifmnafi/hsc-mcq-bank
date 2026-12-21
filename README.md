@@ -1,1 +1,0 @@
-# hsc-mcq-image-bank
